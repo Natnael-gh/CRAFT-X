@@ -10,6 +10,8 @@ CRAFT-X combines adapted DINO and CLIP image features for X-ray threat recogniti
   <a href="https://natnael-gh.github.io/CRAFT-X/">&#127760; <strong>Project Page</strong></a>
   &nbsp;|&nbsp;
   <a href="#inference-demo">&#128377;&#65039; <strong>Inference Demo</strong></a>
+  &nbsp;|&nbsp;
+  <a href="#citation-and-license">&#128221; <strong>Citation</strong></a>
 </p>
 
 ![CRAFT-X architecture](page/assets/craftx3.webp)
@@ -145,12 +147,27 @@ This example reports single-label top-1 accuracy and macro-F1 for one
 target folder. Reproducing the manuscript tables requires the corresponding
 checkpoints, target datasets, and evaluation splits.
 
+## Citation and license
+
+If you use CRAFT-X in your research, please cite the paper.
+
+```bibtex
+@article{takele2026craftx,
+  author  = {Takele, Natnael and Velayudhan, Divya and Mahapatra, Dwarikanath and AlMarzouqi, Hasan and Werghi, Naoufel},
+  title   = {{CRAFT-X}: Cross-modal Representation Adaptation and Fusion for Threat Recognition in X-ray Imagery},
+  journal = {IEEE Access},
+  note    = {Accepted for publication}
+}
+```
+
+The repository code is available under the [MIT License](LICENSE).
+See [Third-party notices](THIRD_PARTY_NOTICES.md) for included components.
+
 ## References
 
 - [Manuscript settings](configs/paper_reference/README.md)
 - [Ablation configs](configs/ablations/) and [DINOv3 config](configs/tqcf_dinov3.yaml)
 - [Checkpoint formats](docs/checkpoints.md)
-- [License](LICENSE) and [third-party notices](THIRD_PARTY_NOTICES.md)
 
 To preview the project page locally, run
 `python -m http.server 8765 --directory page` and open
