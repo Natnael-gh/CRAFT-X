@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: If you use CRAFT-X, please cite the research manuscript.
+title: 'CRAFT-X: Cross-modal Representation Adaptation and Fusion for Threat Recognition in X-ray Imagery'
+type: software
+authors:
+  - family-names: Takele
+    given-names: Natnael
+  - family-names: Velayudhan
+    given-names: Divya
+  - family-names: Mahapatra
+    given-names: Dwarikanath
+  - family-names: AlMarzouqi
+    given-names: Hasan
+  - family-names: Werghi
+    given-names: Naoufel
+version: 0.1.0
+license: MIT

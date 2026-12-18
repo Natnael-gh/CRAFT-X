@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+runs/
+data/
+weights/
+cache/
+*.pth
+*.pt
+*.xlsx
+*.log
+*.ipynb
+.env
+.DS_Store

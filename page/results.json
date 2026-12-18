@@ -1,0 +1,14 @@
+{
+  "status": "Research manuscript",
+  "protocol": "Source-trained on STCray and PIDray; four target datasets evaluated without target-domain fitting. Accuracy and macro-F1 are percentages. Means are unweighted dataset means.",
+  "targets": ["XrayPI", "HiXray", "DVXray", "SIXray"],
+  "methods": [
+    {"name": "CRAFT-X (DINOv2)", "group": "source-adapted", "accuracy": [30.56, 15.82, 39.04, 54.19], "macro_f1": [24.58, 8.95, 29.21, 50.41]},
+    {"name": "DINOv2 + LoRA", "group": "source-adapted", "accuracy": [29.76, 4.27, 38.19, 55.36], "macro_f1": [15.63, 2.99, 27.39, 51.73]},
+    {"name": "CRAFT-X (no LoRA)", "group": "source-adapted", "accuracy": [25.08, 7.36, 25.68, 45.29], "macro_f1": [16.25, 6.81, 20.33, 40.94]},
+    {"name": "CoPrompt", "group": "source-adapted baseline", "accuracy": [28.18, 13.85, 34.15, 37.62], "macro_f1": [22.68, 6.25, 25.29, 34.96]},
+    {"name": "Talk2DINO", "group": "pretrained reference", "accuracy": [27.03, 15.00, 21.83, 30.67], "macro_f1": [23.94, 9.88, 18.73, 32.05]}
+  ],
+  "in_domain": {"datasets": ["PIDray Easy", "PIDray Hard", "PIDray Hidden", "STCray"], "craftx_accuracy": [84.22, 65.50, 59.90, 26.45], "craftx_macro_f1": [85.07, 56.44, 58.92, 22.64]},
+  "source": "CRAFT-X manuscript, cross-dataset comparison and component-analysis tables; four target columns excluding CLCXray"
+}

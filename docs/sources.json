@@ -1,0 +1,15 @@
+{
+  "origin": "Local CoOp-main working copy; Git revision unavailable",
+  "source_sha256": {
+    "clip/__init__.py": "d7930eb290ebed432116795c91473200d098451a94c0aedd4ae0f934f97955e8",
+    "clip/clip.py": "f42d29d6ff24715a4d3dd6860c820ea21a3839e3a45b42ad92c7bc37019cd3c6",
+    "clip/model.py": "c0ba5cb62eafbf21e6c4e861e9caf6933d1c7e82313d37f953cd2c1ae85f78de",
+    "clip/simple_tokenizer.py": "d1b09f10ed3d1e2c343619cb98cbfacb92363dd8607526a43aa7fe2d60d15bad",
+    "clip/bpe_simple_vocab_16e6.txt.gz": "924691ac288e54409236115652ad4aa250f48203de50a9e4722a6ecd48d6804a",
+    "trainers/coop.py": "a214b7623eee0b84b655589bb12de99cc5dfa6ce2d7ed2381aa3b6144b61337c",
+    "fixed_random_projection_attention.py": "f0490724c96a6668d3a7bc229a6fd76d066c1305a6059f4602abebd6f9395690",
+    "frozen_lora_controls.py": "d3d2756cc82c7bcb3ecc7f0b2d187bd3498b7f4276f668c136583de2f841f8df",
+    "dinov2_qv_lora.py": "7b8b0ad0654d3d922ee3dd93a5c6a59607681fcf951e0054516b0d6e7288b1b1",
+    "triview_common.py": "2f2a12a410172fa92cb4cf20547c6cebdee6edfd38e00ac78b1a204875ec03d0"
+  }
+}

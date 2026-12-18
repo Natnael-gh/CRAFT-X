@@ -1,0 +1,28 @@
+status: historical_paper_reference_only
+source_dataset: STCray + PIDray training collection
+backbone:
+  dinov2: ViT-B/14 with registers, 518 x 518
+  clip: ViT-B/32, 224 x 224
+apclip:
+  context_tokens: 4
+  adapter: 512-128-512, bias free
+  residual: 0.2
+  configured_epochs: 140
+  selected_epoch: 50
+  observed_scheduler_last_epoch: 95
+dino_adaptation:
+  rank: 8
+  alpha: 16
+  dropout: 0.05
+  preservation_weight: 0.1
+  configured_epochs: 20
+  selected_epoch: 10
+tqcf:
+  qkv_trainable_parameters: 786432
+  projection_seed: 1
+  learning_rate: 0.0001
+  weight_decay: 0.01
+  entropy_weight: 0.02
+  configured_epochs: 20
+  selected_epoch: 14
+validation_limitations: historical AP-CLIP source loader reused training images for validation

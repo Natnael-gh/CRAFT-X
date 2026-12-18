@@ -1,0 +1,12 @@
+stage: dino_lora
+seed: 1
+rank: 8
+alpha: 16
+dropout: 0.05
+preserve_weight: 0.1
+projection_lr: 0.0001
+lora_lr: 0.00001
+weight_decay: 0.01
+batch_size: 16
+epochs: 20
+logit_temperature: 1

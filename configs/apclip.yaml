@@ -1,0 +1,14 @@
+stage: apclip
+seed: 1
+context_tokens: 4
+adapter_residual: 0.2
+prompt_learning: true
+image_adapter: true
+batch_size: 16
+workers: 4
+epochs: 20
+warmup_epochs: 0
+prompt_lr: 0.005
+adapter_lr: 0.00375
+momentum: 0.9
+weight_decay: 0.0005
