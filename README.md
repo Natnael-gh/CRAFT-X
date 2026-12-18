@@ -2,9 +2,45 @@
 
 CRAFT-X combines adapted DINO and CLIP image features for X-ray threat recognition.
 
-[Paper](https://example.com/craft-x-paper) | [Project page](page/index.html) | [Citation](CITATION.cff)
+<p align="center">
+  <a href="https://example.com/craft-x-paper">&#128196; <strong>Paper</strong></a>
+  &nbsp;|&nbsp;
+  <a href="#model-weights">&#128230; <strong>Model Weights</strong></a>
+  &nbsp;|&nbsp;
+  <a href="https://natnael-gh.github.io/CRAFT-X/">&#127760; <strong>Project Page</strong></a>
+  &nbsp;|&nbsp;
+  <a href="#inference-demo">&#128377;&#65039; <strong>Inference Demo</strong></a>
+</p>
 
 ![CRAFT-X architecture](page/assets/craftx3.webp)
+
+## Model weights
+
+The Drive download link is pending. The manuscript weights use this layout.
+
+```text
+CRAFT_weights/
+  random_attention.pth
+  triview_dinov2_qv_lora_pretrained_518_dino_only.pth
+  prompt_learner/model.pth.tar-50
+  adapter/model.pth.tar-50
+```
+
+## Inference demo
+
+Download the [backbone weights and DINOv2 source](#1-install), and place the
+four manuscript checkpoints in `CRAFT_weights/`. Run from the repository root.
+
+```bash
+python -m pip install -e ".[demo]"
+python -m streamlit run demo/app.py --server.address 127.0.0.1 -- --trusted-legacy
+```
+
+Use `--trusted-legacy` with the original CRAFT-X checkpoint bundle from a trusted
+source. Upload an X-ray image, enter candidate classes, and select **Run
+inference**. The demo computes the predicted class and similarity scores on
+your machine. Use `--help` after the Streamlit argument separator to see the
+available model path and device options.
 
 ## 1. Install
 
